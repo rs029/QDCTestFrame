@@ -1,0 +1,16 @@
+{
+  "bindingCulture": {
+    "name": "en-us"
+  },
+  "language": {
+    "feature": "en-us"
+  },
+  "runtime": {
+    "missingOrPendingStepsOutcome": "Error"
+  },
+  "generator": {
+    "allowRowTests": true,
+    "allowDebugGeneratedFiles": true,
+    "generateAsyncTests": false
+  }
+} 
